@@ -1,0 +1,5 @@
+interface:
+  display_name: "凸星人观点卡"
+  short_description: "锁定三位凸星人身份，制作观点卡与黑红手刷主题封面"
+  brand_color: "#FF1010"
+  default_prompt: "Use $tuxingren-thought-cards to turn my Chinese reflection into a vertical black-red brush-title cover and 3–5 identity-locked Tuxingren thought cards."
